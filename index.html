@@ -1,0 +1,11 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amer Karim Team Streak | سجل المذاكرة اليومي</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Amer Karim Team Streak</h1><p>سجل مذاكرتك كل يوم، وشوف السلسلة والساعات في الأسبوع. أداة مساعدة لأعضاء فريق المذاكرة، وليست الموقع الرسمي للفريق. البيانات تتحفظ في متصفحك فقط.</p>
+<a href="https://eng-amer-karim.vercel.app">eng-amer-karim.vercel.app</a></header>
+<main><section><h2>سجل اليوم</h2>
+<div class="row"><label>التاريخ <input type="date" id="date"></label><label>المادة <input id="subject" value="عربي"></label><label>الدقائق <input type="number" id="min" min="1" max="1440" value="45"></label><button id="add" class="primary">سجل</button></div><p id="err" role="alert"></p></section>
+<section><h2>الحالة</h2><div class="cards"><div><b id="cur">0</b><span>السلسلة الحالية (يوم)</span></div><div><b id="best">0</b><span>أفضل سلسلة</span></div><div><b id="wk">0</b><span>دقائق الأسبوع (من السبت)</span></div></div>
+<div class="row"><label>أقل مدة لحساب اليوم (دقيقة) <input type="number" id="mm" min="1" value="30"></label><label>موعد امتحان <input type="date" id="exam"></label></div><p id="cd"></p><div id="subs"></div></section>
+<section><h2>آخر التسجيلات</h2><div id="list"></div><button id="exp">تنزيل CSV</button> <button id="clr">مسح الكل</button></section></main>
+<footer>Built by Amer Karim. الأسبوع يبدأ من السبت.</footer>
+<script src="lib.js"></script><script src="app.js"></script></body></html>

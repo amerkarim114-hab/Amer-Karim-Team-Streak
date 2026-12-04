@@ -1,0 +1,7 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#0b1f17;color:#e8f5ee}header,main,footer{max-width:860px;margin:auto;padding:16px}
+a{color:#6ee7b7}section{background:#12342a;border-radius:10px;padding:16px;margin-bottom:14px}
+input{background:#0b1f17;color:#e8f5ee;border:1px solid #3f6b5a;border-radius:6px;padding:6px;margin:2px}
+button{background:#2d5d4b;color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;margin:4px 0}button.primary{background:#10b981}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.cards{display:flex;gap:10px;flex-wrap:wrap}.cards div{flex:1;min-width:140px;background:#0b1f17;border-radius:8px;padding:10px;text-align:center}
+.cards b{display:block;font-size:30px;color:#6ee7b7}#err{color:#fca5a5}.it{display:flex;justify-content:space-between;border-bottom:1px solid #2d5d4b;padding:4px 0}footer{color:#8fb5a4;font-size:13px}
+.bar{height:8px;background:#10b981;border-radius:4px;margin:2px 0 8px}
